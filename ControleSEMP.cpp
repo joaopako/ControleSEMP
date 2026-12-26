@@ -1,4 +1,5 @@
 #include "ControleSEMP.h"
+#include <IRremote.hpp>
 
 ControleSEMP::ControleSEMP(uint8_t pinoReceptor) {
   _pinoRec = pinoReceptor;

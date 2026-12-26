@@ -2,7 +2,6 @@
 #define CONTROLE_SEMP_H
 
 #include <Arduino.h>
-#include <IRremote.hpp>
 
 // Enumera‡Æo com todos os 52 botäes do controle SEMP CT 6560
 enum BotaoSEMP {
