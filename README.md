@@ -5,7 +5,7 @@ Biblioteca para **Arduino** e **ESP32** que facilita o uso do controle remoto in
 Todos os **52 botões** do controle já estão mapeados (protocolo NEC), permitindo que você identifique cada tecla pressionada por nomes legíveis (como `BOTAO_POWER`, `BOTAO_VOL_MAIS`, `BOTAO_ENTER`) em vez de lidar diretamente com códigos hexadecimais.
 
 <p align="center">
-  <img src="assets/controle-semp-ct6560.png" alt="Controle Remoto SEMP CT 6560" width="220"/>
+  <img src="controle-semp-ct6560.png" alt="Controle Remoto SEMP CT 6560" width="220"/>
 </p>
 
 ---
